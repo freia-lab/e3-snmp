@@ -5,6 +5,8 @@ Module.symvers
 Mkfile.old
 dkms.conf
 core.*
+snmp/snmp.Makefile
+cellMods
 #*
 .#*
 \#*
